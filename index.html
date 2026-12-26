@@ -6,24 +6,33 @@
 <title>Mu (Henry) Ha | Mechanical Engineering</title>
 <meta name="description" content="Henry Ha’s work in mechanical testing, industrial sensing and machine health, and manufacturing automation.">
 <link rel="icon" href="assets/icons/favicon.ico">
-<link rel="stylesheet" href="css/portfolio.css">
+<link rel="stylesheet" href="css/portfolio.css?v=3">
 </head>
 <body id="home">
-<header><a href="#home">Henry Ha</a><nav aria-label="Main"><a href="#projects">Projects</a><a href="#work">Experience</a><a href="#education">Education</a><a id="resume" aria-label="Résumé (PDF)" href="assets/docs/Mu_Ha_Product_Design.pdf">Résumé ↗</a></nav></header>
+<header><a class="brand" href="#home" aria-label="Henry Ha, home"><svg viewBox="0 0 40 32" aria-hidden="true"><path d="M3 30V3l10 15L23 3v27M23 16h14M37 2v28" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/></svg><span>Henry Ha</span></a><nav aria-label="Main"><a href="#projects">Projects</a><a href="#work">Experience</a><a href="#education">Education</a><a id="resume" aria-label="Résumé (PDF)" href="assets/docs/Mu_Ha_Product_Design.pdf">Résumé ↗</a></nav></header>
 <main>
 <section class="intro">
 <div>
-<small>Mechanical engineering &amp; data science · Surrey, BC</small>
-<h1>Mu (Henry) Ha</h1>
-<p>I’m Henry. At Weir Canada, I check inspection records against engineering drawings and write software to prepare quality reports for fabricated piping.</p>
-<p>I studied mechanical engineering at Waterloo and data science at UBC. I like working on both sides of a test bench, from designing the fixture that holds a motor to writing the code that tells me how it performed.</p>
+<small>Mechanical engineering &amp; data science</small>
+<h1>Mu <em>(Henry)</em> Ha</h1>
+<p>I work in quality control at Weir Canada in Surrey, BC. I check fabricated piping against engineering drawings and write software to automate inspection reports.</p>
+<p>I studied mechanical engineering at Waterloo and data science at UBC. My favorite projects use both, like building a motor test fixture and writing the code to measure how the motor performs.</p>
 <div class="links"><a href="mailto:mu2024ha@gmail.com">mu2024ha@gmail.com</a><a href="https://github.com/henryha2019">GitHub</a><a href="https://www.linkedin.com/in/mu-henry-ha">LinkedIn</a></div>
 </div>
 <img src="assets/img/profile.jpg" alt="Henry Ha">
 </section>
 <section id="projects">
 <h2>Selected projects</h2>
-<nav class="index" aria-label="Project shortcuts"><a href="#servo">Servo fixture</a><a href="#pipe">Pipe tracker</a><a href="#health">Machine health</a><a href="#automation">Test automation</a><a href="#arm">Robotic arm</a></nav>
+
+<article id="pipe">
+<div><small>Industrial sensing · Aug 2026 – present</small><h3>Locating pipe with Bluetooth</h3>
+<p>I built a prototype at home to see how precisely I could locate a pipe indoors with a Bluetooth tag. I spent about $30 on a tag and three receivers and used MQTT to collect signal readings.</p>
+<p>Calibration brought the location error down from roughly 2–3 metres to about 1 metre in controlled tests. Steel racks complicate the readings on the floor, so I included their effects in the plan for an on-site pilot.</p></div>
+<figure >
+<div class="player"><video controls playsinline muted preload="none" poster="assets/img/projects/pipe-wide.png" aria-label="Bluetooth tracking walk test" src="assets/img/projects/pipe-wide.mp4"></video></div>
+<figcaption>Walk test after calibration. The bright dot tracks the tag as I carry it from RX02 to RX03 to RX01.</figcaption>
+</figure>
+</article>
 <article id="servo">
 <div><small>Hardware testing · Feb – Mar 2026</small>
 <h3>Measuring a servo’s actual travel</h3>
@@ -44,21 +53,12 @@
 </svg>
 <figcaption>Servo test fixture, exploded view (schematic)</figcaption></figure>
 </article>
-<article id="pipe">
-<div><small>Industrial sensing · Aug 2026 – present</small><h3>Locating pipe with Bluetooth</h3>
-<p>I built a prototype at home to see how precisely I could locate a pipe indoors with a Bluetooth tag. I spent about $30 on a tag and three receivers and used MQTT to collect signal readings.</p>
-<p>Calibration brought the location error down from roughly 2–3 metres to about 1 metre in controlled tests. Steel racks complicate the readings on the floor, so I included their effects in the plan for an on-site pilot.</p></div>
-<figure class="tracker">
-<video controls playsinline muted preload="none" poster="assets/img/projects/pipe.png" width="824" height="766" aria-label="Calibrated Bluetooth beacon walk test" src="assets/img/projects/pipe.mp4"></video>
-<figcaption>Walk test after calibration. The bright dot tracks the tag as I carry it from RX02 to RX03 to RX01.</figcaption>
-</figure>
-</article>
 <article id="health">
 <div><small>UBC capstone · Apr – Jun 2025</small><h3>Tracking machine health</h3>
 <p>For Brilliant Automation, I worked with machine readings and waveforms sampled at different rates. I combined them into health scores for 12 metrics and built a dashboard to show how those scores changed over time.</p>
 <p>To test how the model would perform on new readings, I trained it on earlier data and evaluated it on the next period. I repeated that process five times, expanding the training set at each step.</p>
 <div class="links"><a href="https://github.com/henryha2019/capstone">Capstone code</a><a href="https://docs.google.com/presentation/d/1tsvjiBXDVXvVI7k3FpqnnCrjo5kDpW_P/edit?usp=sharing">Capstone slides</a></div></div>
-<figure><a href="assets/img/projects/Dashboard.gif"><img loading="lazy" src="assets/img/projects/Dashboard.gif" alt="Machine health dashboard"></a><figcaption>Open the dashboard demo at full size</figcaption></figure>
+<figure><div class="player"><video controls playsinline muted preload="none" poster="assets/img/projects/dashboard-cover.jpg" aria-label="Machine health dashboard" src="assets/img/projects/dashboard.mp4"></video></div><figcaption>Machine health dashboard</figcaption></figure>
 </article>
 <article id="automation">
 <div><small>Test automation · Jul 2025 – Jan 2026</small>
@@ -66,12 +66,12 @@
 <p>What should a test station record if a device stops responding halfway through a run? I built a TCP/IP simulator so I could trigger timeouts, drifting readings and intermittent failures on demand.</p>
 <p>The test runner logs each step by serial number in JSON. I used those records to calculate first-pass yield, rank failure causes and generate qualification reports automatically.</p>
 <div class="links"><a href="https://github.com/henryha2019/mtap">View the test framework on GitHub</a></div></div>
-<figure><video controls muted playsinline preload="metadata" src="assets/img/projects/mtap.mp4"></video><figcaption>Manufacturing test automation platform demo</figcaption></figure>
+<figure><div class="player"><video controls playsinline muted preload="none" poster="assets/img/projects/mtap-cover.jpg" aria-label="Test automation overview" src="assets/img/projects/mtap.mp4"></video></div><figcaption>Test results dashboard illustration</figcaption></figure>
 </article>
 <article id="arm">
 <div><small>Robotics · Feedback control</small><h3>Tuning a robotic arm</h3>
 <p>Moving one joint affected the motion of the others. I used system identification to investigate the coupling, then tuned the Arduino controller and ran the same trajectories under different loads to check repeatability.</p></div>
-<figure><video controls muted playsinline preload="metadata" src="assets/img/projects/arm.mp4"></video><figcaption>Robotic manipulator test</figcaption></figure>
+<figure><div class="player"><video controls playsinline muted preload="none" poster="assets/img/projects/arm-cover.jpg" aria-label="Robotic arm motion" src="assets/img/projects/arm.mp4"></video></div><figcaption>Robotic arm motion illustration</figcaption></figure>
 </article>
 </section>
 <section id="work"><h2>Experience</h2>
@@ -90,5 +90,5 @@
 </section>
 </main>
 <footer><a href="mailto:mu2024ha@gmail.com">mu2024ha@gmail.com</a><a href="#home">Back to top ↑</a></footer>
-<script src="js/navigation.js"></script>
+<script src="js/navigation.js?v=3"></script>
 </body></html>
