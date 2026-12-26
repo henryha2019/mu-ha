@@ -1,180 +1,91 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Mu (Henry) Ha — ML Engineer with deep roots in manufacturing and physical systems. Portfolio of production ML projects, automation systems, and engineering work." />
-    <title>Mu (Henry) Ha</title>
-
-    <link rel="icon" href="assets/icons/favicon.ico" />
-    <link rel="stylesheet" href="css/theme.css" />
-    <link rel="stylesheet" href="css/style.css" />
-  </head>
-
-  <body>
-    <!-- Header / Nav -->
-    <header class="site-header">
-      <div class="container header-inner">
-        <a class="brand" href="#home" aria-label="Go to Home">
-          <span class="brand-mark"></span>
-          <span class="brand-text" id="navName">Mu (Henry) Ha</span>
-        </a>
-
-        <nav class="nav" aria-label="Primary">
-          <a href="#home" class="nav-link">Home</a>
-          <a href="#projects" class="nav-link">Projects</a>
-          <a href="#work" class="nav-link">Work Experience</a>
-          <a href="#education" class="nav-link">Education</a>
-          <a href="#resume" class="nav-link">Resume</a>
-          <a href="#skills" class="nav-link">Skills</a>
-        </nav>
-
-        <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
-          <span class="nav-toggle-bar"></span>
-          <span class="nav-toggle-bar"></span>
-          <span class="nav-toggle-bar"></span>
-        </button>
-      </div>
-
-      <div class="mobile-nav container" id="mobileNav" aria-hidden="true">
-        <a href="#home" class="nav-link">Home</a>
-        <a href="#projects" class="nav-link">Projects</a>
-        <a href="#work" class="nav-link">Work Experience</a>
-        <a href="#education" class="nav-link">Education</a>
-        <a href="#resume" class="nav-link">Resume</a>
-        <a href="#skills" class="nav-link">Skills</a>
-      </div>
-    </header>
-
-    <main>
-      <!-- Home -->
-      <section id="home" class="section hero">
-        <div class="container hero-grid">
-          <div class="hero-media reveal">
-            <img
-              class="profile-img"
-              src="assets/img/profile.jpg"
-              alt="Profile photo"
-              loading="lazy"
-            />
-          </div>
-
-          <div class="hero-content reveal">
-            <p class="eyebrow" id="metaRole">ML Engineer · Manufacturing & Physical Systems</p>
-            <h1 class="headline" id="homeHeadline">
-              ML Engineer with Deep Roots in Manufacturing & Physical Systems
-            </h1>
-
-            <div class="prose" id="homeAbout"></div>
-
-            <div class="meta-links" id="metaLinks"></div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Projects -->
-      <section id="projects" class="section">
-        <div class="container">
-          <div class="section-head">
-            <h2>Projects</h2>
-            <p class="muted">Selected work with emphasis on measurable outcomes and engineering rigor.</p>
-          </div>
-
-          <div class="grid projects-grid" id="projectsGrid"></div>
-        </div>
-      </section>
-
-      <!-- Work Experience -->
-      <section id="work" class="section section-alt">
-        <div class="container">
-          <div class="section-head">
-            <h2>Work Experience</h2>
-            <p class="muted">Impact-focused roles and engagements.</p>
-          </div>
-
-          <div class="list work-list" id="workList"></div>
-        </div>
-      </section>
-
-      <!-- Education -->
-      <section id="education" class="section section-alt">
-        <div class="container">
-          <div class="section-head">
-            <h2>Education</h2>
-            <p class="muted">Formal training that underpins my engineering and data science work.</p>
-          </div>
-
-          <div class="list education-list" id="educationList"></div>
-        </div>
-      </section>
-
-      <!-- Resume -->
-      <section id="resume" class="section section-alt">
-        <div class="container">
-          <div class="section-head">
-            <h2>Resume</h2>
-            <p class="muted">
-              Targeted versions for Mechanical Engineering, Data Science, and MLOps / Cloud roles.
-              Preview in-browser or download the PDF.
-            </p>
-          </div>
-
-          <div class="grid projects-grid" id="resumeGrid"></div>
-        </div>
-      </section>
-
-      <!-- Skills -->
-      <section id="skills" class="section section-alt">
-        <div class="container">
-          <div class="section-head">
-            <h2>Skills</h2>
-            <p class="muted">Core competencies across manufacturing, automation, and data systems.</p>
-          </div>
-
-          <div class="grid skills-grid" id="skillsGrid"></div>
-        </div>
-      </section>
-
-      <!-- Footer -->
-      <footer class="site-footer">
-        <div class="container footer-inner">
-          <p class="muted">© <span id="year"></span> <span id="footerName">Mu (Henry) Ha</span></p>
-          <a class="muted" href="#home">Back to top</a>
-        </div>
-      </footer>
-    </main>
-
-    <!-- Resume preview modal (single shared dialog) -->
-    <dialog class="modal" id="resumeModal" aria-label="Resume preview">
-      <div class="modal-inner">
-        <div class="modal-head">
-          <div>
-            <div class="modal-title" id="resumeModalTitle">Resume Preview</div>
-            <div class="muted modal-sub" id="resumeModalSub">PDF preview</div>
-          </div>
-          <button class="btn btn-ghost modal-close" id="resumeModalClose" type="button">Close</button>
-        </div>
-
-        <div class="modal-body">
-          <iframe
-            id="resumeModalFrame"
-            title="Resume PDF Preview"
-            class="modal-frame"
-            src=""
-            loading="lazy"
-          ></iframe>
-        </div>
-
-        <div class="modal-foot">
-          <a class="btn" id="resumeModalDownload" href="#" download>Download PDF</a>
-          <a class="btn btn-ghost" id="resumeModalOpenNew" href="#" target="_blank" rel="noreferrer">
-            Open in new tab
-          </a>
-        </div>
-      </div>
-    </dialog>
-
-    <script src="js/render.js"></script>
-    <script src="js/main.js"></script>
-  </body>
-</html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mu (Henry) Ha | Mechanical Engineering</title>
+<meta name="description" content="Henry Ha’s work in mechanical testing, industrial sensing and machine health, and manufacturing automation.">
+<link rel="icon" href="assets/icons/favicon.ico">
+<link rel="stylesheet" href="css/portfolio.css">
+</head>
+<body id="home">
+<header><a href="#home">Henry Ha</a><nav><a href="#projects">Projects</a><a href="#work">Experience</a><a href="#education">Education</a><a id="resume" href="assets/docs/Mu_Ha_Product_Design.pdf">Résumé (PDF)</a></nav></header>
+<main>
+<section class="intro">
+<div>
+<small>Mechanical engineering &amp; data science · Surrey, BC</small>
+<h1>Mu (Henry) Ha</h1>
+<p>I’m Henry. At Weir Canada, I check inspection records against engineering drawings and write software to prepare quality reports for fabricated piping.</p>
+<p>I studied mechanical engineering at Waterloo and data science at UBC. I like working on both sides of a test bench, from designing the fixture that holds a motor to writing the code that tells me how it performed.</p>
+<div class="links"><a href="mailto:mu2024ha@gmail.com">mu2024ha@gmail.com</a><a href="https://github.com/henryha2019">GitHub</a><a href="https://www.linkedin.com/in/mu-henry-ha">LinkedIn</a></div>
+</div>
+<img src="assets/img/profile.jpg" alt="Henry Ha">
+</section>
+<section id="projects">
+<h2>Selected projects</h2>
+<article>
+<div><small>Hardware testing · Feb – Mar 2026</small>
+<h3>Measuring a servo’s actual travel</h3>
+<p>Sending a servo a command for 90° tells me very little about where the shaft stops. For an MG996R test station, I designed a fixture that lines up a magnet on the output shaft with an AS5600 angle sensor.</p>
+<p>An ESP32 reads the angle and current as the servo sweeps. I logged both measurements along with the sweep time to set acceptance limits for each unit.</p></div>
+<figure>
+<svg viewBox="0 0 480 282" role="img" aria-label="Exploded schematic of the servo output shaft, magnet and angle sensor aligned on the same axis">
+<g stroke="#234441" stroke-width="1.6" fill="#f8f8f3">
+<path d="M120 169h240v78H120zM102 186h18v10h-18zM360 186h18v10h-18z"/>
+<path d="M181 169v-10h78v10M207 159v-25h26v25"/>
+<path d="M211 135v19m5-19v19m5-19v19m5-19v19m4-19v19" stroke-width=".8"/>
+<path d="M167 55h106v8H167zM205 63h30v12h-30z" fill="#234441"/>
+<rect x="204" y="106" width="32" height="11" fill="#c55a33"/>
+<path d="M220 24v150" stroke="#c55a33" stroke-dasharray="5 4"/>
+<path d="M240 70h54m-52 41h52m-54 35h54" stroke-width="1"/>
+</g>
+<g fill="#234441" font-family="monospace" font-size="14"><text x="302" y="75">AS5600 sensor</text><text x="302" y="116">Magnet</text><text x="302" y="151">Output shaft</text><text x="201" y="214">MG996R</text></g>
+</svg>
+<figcaption>Servo test fixture, exploded view (schematic)</figcaption></figure>
+</article>
+<article>
+<div><small>Industrial sensing · Aug 2026 – present</small><h3>Finding pipe on the shop floor</h3>
+<p>At Weir, I wanted to see how precisely I could locate a pipe indoors with a Bluetooth tag. I spent about $30 on a tag and three receivers and used MQTT to collect signal readings.</p>
+<p>Calibration brought the location error down from roughly 2–3 metres to about 1 metre in controlled tests. Steel racks complicate the readings on the floor, so I included their effects in the plan for an on-site pilot.</p></div>
+<aside><h4>Location error in controlled tests</h4>
+<div class="bar">Before calibration <b>2–3 m</b></div><div class="bar after">After calibration <b>~1 m</b></div>
+<figcaption>The striped portion shows the reported range.</figcaption></aside>
+</article>
+<article>
+<div><small>UBC capstone · Apr – Jun 2025</small><h3>Tracking machine health</h3>
+<p>For Brilliant Automation, I worked with machine readings and waveforms sampled at different rates. I combined them into health scores for 12 metrics and built a dashboard to show how those scores changed over time.</p>
+<p>To test how the model would perform on new readings, I trained it on earlier data and evaluated it on the next period. I repeated that process five times, expanding the training set at each step.</p>
+<div class="links"><a href="https://github.com/henryha2019/capstone">Capstone code</a><a href="https://docs.google.com/presentation/d/1tsvjiBXDVXvVI7k3FpqnnCrjo5kDpW_P/edit?usp=sharing">Capstone slides</a></div></div>
+<figure><a href="assets/img/projects/Dashboard.gif"><img loading="lazy" src="assets/img/projects/Dashboard.gif" alt="Machine health dashboard"></a><figcaption>Open the dashboard demo at full size</figcaption></figure>
+</article>
+<article>
+<div><small>Test automation · Jul 2025 – Jan 2026</small>
+<h3>Testing the test station</h3>
+<p>What should a test station record if a device stops responding halfway through a run? I built a TCP/IP simulator so I could trigger timeouts, drifting readings and intermittent failures on demand.</p>
+<p>The test runner logs each step by serial number in JSON. I used those records to calculate first-pass yield, rank failure causes and generate qualification reports automatically.</p>
+<div class="links"><a href="https://github.com/henryha2019/mtap">View the test framework on GitHub</a></div></div>
+<figure><video controls muted playsinline preload="metadata" src="assets/img/projects/mtap.mp4"></video><figcaption>Manufacturing test automation platform demo</figcaption></figure>
+</article>
+<article>
+<div><small>Robotics · Feedback control</small><h3>Tuning a robotic arm</h3>
+<p>Moving one joint affected the motion of the others. I used system identification to investigate the coupling, then tuned the Arduino controller and ran the same trajectories under different loads to check repeatability.</p></div>
+<figure><video controls muted playsinline preload="metadata" src="assets/img/projects/arm.mp4"></video><figcaption>Robotic manipulator test</figcaption></figure>
+</article>
+</section>
+<section id="work"><h2>Experience</h2>
+<div class="row"><small>Aug 2026 – present</small><div><h3>Weir Canada</h3>Quality Control Coordinator · Surrey, BC
+<p>I check flange orientation, bends and weld locations against the drawings. When a part is out of tolerance, I pull together the inspection records and production history so engineering can decide how to handle it. I use Python to extract data from PDFs and Excel VBA to prepare the quality documents that accompany each shipment.</p></div></div>
+<div class="row"><small>Sep 2021 – Apr 2022</small><div><h3>Resolution Life US</h3>Cloud Engineering Intern
+<p>I built a standard Amazon EC2 image with the applications our team needed already installed, and automated monthly reports on AWS usage and costs.</p></div></div>
+<div class="row"><small>Jan – Apr 2021</small><div><h3>University of Waterloo</h3>Research Assistant · Computer vision
+<p>I trained U-Net models to estimate ice concentration from satellite images and distinguish ice, open water and land.</p></div></div>
+<div class="row"><small>2019 – 2020</small><div><h3>Weir Minerals</h3>Mechanical Design and Manufacturing Engineering Co-ops
+<p>I modeled manifolds and pipe spools in Siemens NX and checked stresses in SolidWorks. On the manufacturing side, I tested gasket compression and deformation and set up bills of materials and production routings in SAP.</p></div></div>
+</section>
+<section id="education"><h2>Education</h2>
+<div class="row"><small>2024 – 2025</small><div><h3>University of British Columbia</h3>Master of Data Science</div></div>
+<div class="row"><small>2018 – 2024</small><div><h3>University of Waterloo</h3>BASc in Mechanical Engineering, Honours Co-op, with Distinction<br>Options in Artificial Intelligence and Management Sciences</div></div>
+</section>
+</main>
+<footer><a href="mailto:mu2024ha@gmail.com">mu2024ha@gmail.com</a><a href="#home">Back to top ↑</a></footer>
+</body></html>
